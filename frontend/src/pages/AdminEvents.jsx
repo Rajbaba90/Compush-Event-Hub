@@ -32,7 +32,7 @@ const AdminEvents = () => {
   // ---------------------------------------------------------
   const fetchEvents = async () => {
     try {
-      const res = await fetch("http://localhost:5000/api/events", {
+      const res = await fetch(`${import.meta.env.REACT_APP_API_URL}/api/events`, {
         method: "GET",
         headers: { Authorization: `Bearer ${token}` },
       });
@@ -78,7 +78,7 @@ const AdminEvents = () => {
     const toastId = toast.info("Deleting...", { autoClose: false });
 
     try {
-      const res = await fetch(`http://localhost:5000/api/events/${id}`, {
+      const res = await fetch(`${import.meta.env.REACT_APP_API_URL}/api/events/${id}`, {
         method: "DELETE",
         headers: { Authorization: `Bearer ${token}` },
       });

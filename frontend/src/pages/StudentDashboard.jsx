@@ -17,8 +17,8 @@ import "./StudentDashboard.css";
 import StudentLayout from "../components/StudentLayout";
 
 // Constants
-const API_EVENTS = "http://localhost:5000/api/events";
-const API_REG = "http://localhost:5000/api/registrations";
+const API_EVENTS = "${import.meta.env.REACT_APP_API_URL}/api/events";
+const API_REG = "${import.meta.env.REACT_APP_API_URL}/api/registrations";
 
 const StudentDashboard = () => {
   const navigate = useNavigate();

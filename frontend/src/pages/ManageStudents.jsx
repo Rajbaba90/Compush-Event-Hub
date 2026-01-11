@@ -5,7 +5,7 @@ import { toast } from "react-toastify";
 import AdminLayout from "../components/AdminLayout";
 import "./ManageStudents.css";
 
-const API = "http://localhost:5000/api";
+const API = `${import.meta.env.REACT_APP_API_URL}/api`;
 
 const ManageStudents = () => {
   const [registrations, setRegistrations] = useState([]);

@@ -218,10 +218,6 @@
   }
 }
 
-/* ============================================================
-   🌟 DELETE CONFIRMATION MODAL (CUSTOM — NO MORE "localhost says")
-   ============================================================ */
-
 .confirm-overlay {
   position: fixed;
   inset: 0;

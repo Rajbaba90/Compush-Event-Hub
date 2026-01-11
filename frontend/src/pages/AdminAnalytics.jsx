@@ -38,7 +38,7 @@ export default function AdminAnalytics() {
     setError(null);
     try {
       const token = localStorage.getItem("token");
-      const res = await fetch("http://localhost:5000/api/stats", {
+      const res = await fetch(`${import.meta.env.REACT_APP_API_URL}/api/stats`, {
         headers: {
           "Content-Type": "application/json",
           Authorization: `Bearer ${token}`,

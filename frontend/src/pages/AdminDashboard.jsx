@@ -92,7 +92,7 @@ const AdminDashboard = () => {
   // ----------------------------------------------------------
   const fetchStats = async () => {
     try {
-      const res = await fetch("http://localhost:5000/api/stats/", {
+      const res = await fetch(`${import.meta.env.REACT_APP_API_URL}/api/stats/`, {
         headers: { Authorization: `Bearer ${token}` },
       });
 
@@ -158,7 +158,7 @@ const AdminDashboard = () => {
     const infoToastId = toast.info("Deleting event...", { autoClose: false });
 
     try {
-      const res = await fetch(`http://localhost:5000/api/events/${id}`, {
+      const res = await fetch(`${import.meta.env.REACT_APP_API_URL}/api/events/${id}`, {
         method: "DELETE",
         headers: { Authorization: `Bearer ${token}` },
       });

@@ -19,8 +19,8 @@ import "react-toastify/dist/ReactToastify.css";
 import StudentLayout from "../components/StudentLayout";
 import "./MyRegistrations.css";
 
-const API = "http://localhost:5000/api/registrations";
-const API_EVENTS = "http://localhost:5000/api/events"; // used to fetch full event details if needed
+const API = "${import.meta.env.REACT_APP_API_URL}/api/registrations";
+const API_EVENTS = "${import.meta.env.REACT_APP_API_URL}/api/events"; // used to fetch full event details if needed
 
 const MyRegistrations = () => {
   const [myRegistrations, setMyRegistrations] = useState([]);

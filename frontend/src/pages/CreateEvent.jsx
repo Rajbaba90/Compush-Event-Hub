@@ -53,7 +53,7 @@ const CreateEvent = () => {
       if (!id) return;
       try {
         const res = await axios.get(
-          `http://localhost:5000/api/events/${id}`,
+          `${import.meta.env.REACT_APP_API_URL}/api/events/${id}`,
           {
             headers: { Authorization: `Bearer ${token}` },
           }
@@ -133,7 +133,7 @@ const CreateEvent = () => {
       if (isEditing && targetId) {
         // UPDATE EVENT
         res = await axios.put(
-          `http://localhost:5000/api/events/${targetId}`,
+          `${import.meta.env.REACT_APP_API_URL}/api/events/${targetId}`,
           eventData,
           { headers: { Authorization: `Bearer ${token}` } }
         );
@@ -143,7 +143,7 @@ const CreateEvent = () => {
       } else {
         // CREATE EVENT
         res = await axios.post(
-          "http://localhost:5000/api/events",
+          `${import.meta.env.REACT_APP_API_URL}/api/events`,
           eventData,
           { headers: { Authorization: `Bearer ${token}` } }
         );

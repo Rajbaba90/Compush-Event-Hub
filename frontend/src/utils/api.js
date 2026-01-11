@@ -2,7 +2,7 @@
 // import axios from "axios";
 
 // const API = axios.create({
-//   baseURL: "http://localhost:5000/api", // correct
+//   baseURL: "${import.meta.env.REACT_APP_API_URL}/api", // correct
 // });
 
 // // Auto attach token
@@ -55,7 +55,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api",
+  baseURL: "${import.meta.env.REACT_APP_API_URL}/api",
 });
 
 // Auto attach token

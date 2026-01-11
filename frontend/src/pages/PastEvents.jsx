@@ -5,7 +5,7 @@ import { FaCalendarAlt, FaClock, FaUniversity } from "react-icons/fa";
 import FeedbackModal from "../components/FeedbackModal";
 import "./PastEvents.css";
 
-const API_EVENTS = "http://localhost:5000/api/events?status=approved";
+const API_EVENTS = "${import.meta.env.REACT_APP_API_URL}/api/events?status=approved";
 
 // Safe date checker
 const safeDate = (ev) => {
